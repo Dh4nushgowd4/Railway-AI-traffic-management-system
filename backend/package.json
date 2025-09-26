@@ -1,0 +1,33 @@
+{
+  "name": "railway-dss-backend",
+  "version": "1.0.1",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "sim:seed": "node -e \"const fs=require('fs'); const sql=fs.readFileSync('src/simulator-schema.sql','utf8'); const pool=require('./src/db'); (async ()=>{ try{ await pool.query(sql); console.log('Simulator schema applied'); process.exit(0);}catch(e){ console.error('Schema apply error',e); process.exit(1);} })()\"",
+    "migrate:up": "node ./scripts/run-migrations.js",
+    "migrate:down": "echo \"manual down not implemented\" && exit 1",
+    "test-db": "node src/testDbConnection.js"
+  },
+  "migrationScripts": {
+    "migrate:up": "node-pg-migrate up",
+    "migrate:down": "node-pg-migrate down"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "knex": "^3.1.0",
+    "pg": "^8.16.3",
+    "railway-dss-official": "file:..",
+    "railway-dss-root": "file:../../..",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "node-pg-migrate": "^7.0.0",
+    "nodemon": "^3.1.10"
+  }
+}

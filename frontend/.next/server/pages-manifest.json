@@ -1,0 +1,8 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/train-tracker": "pages/train-tracker.js",
+  "/": "pages/index.js",
+  "/schedule-builder": "pages/schedule-builder.js"
+}

@@ -1,0 +1,4 @@
+[dotenv@17.2.2] injecting env (5) from .env -- tip: 📡 observe env with Radar: https://dotenvx.com/radar
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Postgres reachable: using PG adapter for simulator
+Railway DSS backend running on port 5050

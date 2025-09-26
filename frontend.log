@@ -1,0 +1,12 @@
+
+> railway-dss-frontend@1.0.0 dev
+> next dev -p 3000
+
+- ready started server on 0.0.0.0:3000, url: http://localhost:3000
+- [36minfo[39m Loaded env from /Users/preethamgowda/Downloads/railway-dss-official/frontend/.env.local
+- [35mevent[39m compiled client and server successfully in 96 ms (18 modules)
+(node:15308) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+- [36mwait[39m compiling / (client and server)...
+- [35mevent[39m compiled client and server successfully in 1506 ms (788 modules)
+[?25h

@@ -1,0 +1,52 @@
+{
+  "blocks": {
+    "B1": {
+      "id": "B1",
+      "length_m": 500,
+      "next_blocks": [
+        "B2"
+      ],
+      "type": "line"
+    },
+    "B2": {
+      "id": "B2",
+      "length_m": 200,
+      "type": "platform",
+      "next_blocks": []
+    }
+  },
+  "signals": {
+    "SIG-B1": {
+      "id": "SIG-B1",
+      "block_id": "B1",
+      "aspect": "RED"
+    },
+    "SIG-B2": {
+      "id": "SIG-B2",
+      "block_id": "B2",
+      "aspect": "GREEN"
+    }
+  },
+  "platforms": {
+    "P1": {
+      "id": "P1",
+      "blockId": "B2",
+      "length_m": 600,
+      "occupied_until": "2025-09-25T11:34:09.662Z"
+    }
+  },
+  "block_reservations": [
+    {
+      "blockId": "B1",
+      "trainId": "T1",
+      "fromISO": "2025-09-25T11:28:24.661Z",
+      "toISO": "2025-09-25T11:30:09.661Z"
+    },
+    {
+      "blockId": "B2",
+      "trainId": "T1",
+      "fromISO": "2025-09-25T11:30:09.661Z",
+      "toISO": "2025-09-25T11:34:09.662Z"
+    }
+  ]
+}
